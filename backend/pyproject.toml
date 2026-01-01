@@ -1,0 +1,25 @@
+[project]
+name = "docusaurus-embedding-pipeline"
+version = "1.0.0"
+description = "URL ingestion and embedding pipeline for Docusaurus documentation sites using Cohere embeddings and Qdrant storage"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "cohere>=5.20.0",
+    "openai>=1.12.0",
+    "python-dotenv>=1.2.1",
+    "qdrant-client>=1.16.2",
+    "requests>=2.32.5",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "black>=24.0.0",
+    "flake8>=7.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

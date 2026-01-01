@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python test_agent.py)",
+      "Bash(python -c \"import sys; sys.path.append\\(''./backend''\\); from rag_agent import RAGAgent; print\\(''Agent class successfully defined with methods:'', [method for method in dir\\(RAGAgent\\) if not method.startswith\\(''_''\\)]\\)\")"
+    ]
+  }
+}
